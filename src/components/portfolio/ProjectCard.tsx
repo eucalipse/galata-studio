@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useLanguage } from '../../contexts/LanguageContext';
 import type { Project } from '../../types/content';
 import { ArrowIcon } from '../icons/ArrowIcon';
@@ -7,6 +7,7 @@ import { SitePreview } from './SitePreview';
 export function ProjectCard({ project }: { project: Project }) {
   const { t, lang } = useLanguage();
   const detailHref = `/work/${project.id}`;
+  const [imgError, setImgError] = useState(false);
   return (
     <article className="group flex w-full flex-col">
       <a
@@ -15,8 +16,18 @@ export function ProjectCard({ project }: { project: Project }) {
         aria-hidden="true"
         className="block overflow-hidden rounded-xl border border-line transition-colors duration-200 ease-out group-hover:border-gold/40"
       >
-        <div className="transition-transform duration-300 ease-out group-hover:scale-[1.02]">
-          <SitePreview project={project} />
+        <div className="aspect-[4/3] w-full overflow-hidden transition-transform duration-300 ease-out group-hover:scale-[1.02]">
+          {imgError ? (
+            <SitePreview project={project} />
+          ) : (
+            <img
+              src={`/work/${project.id}.jpg`}
+              alt=""
+              className="h-full w-full object-cover object-top"
+              loading="lazy"
+              onError={() => setImgError(true)}
+            />
+          )}
         </div>
       </a>
 
