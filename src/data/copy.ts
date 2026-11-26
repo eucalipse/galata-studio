@@ -50,6 +50,12 @@ const tr = {
         desc: 'Randevu sistemleri, online ödeme ve ürün katalogları — kullandığınız araçlarla entegre.',
         tags: ['Online randevu', 'Ödeme', 'Stok'],
       },
+      {
+        icon: 'growth' as ServiceIconName,
+        title: 'SEO & Reklam Yönetimi',
+        desc: 'Arama motoru optimizasyonu ve Facebook/Instagram reklam kampanyalarını biz yönetiriz; sitenizi ayrıca yapay zeka destekli arama sonuçlarına (ör. ChatGPT) hazır hale getiririz — bu alan hâlâ yeni ve garanti edilen bir sonuç değil, ama baştan doğru kurulmuş bir site burada da avantaj sağlar.',
+        tags: ['SEO yönetimi', 'Facebook & Instagram reklamları', 'Yapay zeka aramasına hazırlık'],
+      },
     ],
   },
   portfolio: {
@@ -203,6 +209,12 @@ const en: Copy = {
         title: 'Booking & E-commerce',
         desc: 'Appointment systems, online payments and product catalogs — integrated with the tools you already use.',
         tags: ['Online booking', 'Payments', 'Inventory'],
+      },
+      {
+        icon: 'growth',
+        title: 'SEO & Ad Management',
+        desc: "We run search engine optimization and Facebook/Instagram ad campaigns, and build your site to be ready for AI-powered search results (e.g. ChatGPT) — that space is still new and we can't promise specific placement or orders from it, but a well-structured site from day one is positioned to benefit as it matures.",
+        tags: ['SEO management', 'Facebook & Instagram ads', 'AI-search readiness'],
       },
     ],
   },

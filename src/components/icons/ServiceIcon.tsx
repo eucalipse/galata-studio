@@ -51,6 +51,16 @@ export function ServiceIcon({ name, className = 'h-10 w-10' }: ServiceIconProps)
           <path d="M27.5 20.5v-2a2.75 2.75 0 0 1 5.5 0v2" />
         </g>
       )}
+      {name === 'growth' && (
+        <g {...common}>
+          <path d="M5 33V7" />
+          <path d="M5 33h30" />
+          <path d="M8.5 27.5 16 19l5.5 5 10-12" />
+          <path d="M25 11h6.5v6.5" />
+          <circle cx="16" cy="19" r="1.4" fill="currentColor" />
+          <circle cx="21.5" cy="24" r="1.4" fill="currentColor" />
+        </g>
+      )}
     </svg>
   );
 }

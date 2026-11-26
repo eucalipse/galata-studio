@@ -4,7 +4,7 @@ export type Localized = Record<Lang, string>;
 
 export type Category = 'spa' | 'tattoo' | 'medical' | 'model';
 
-export type ServiceIconName = 'design' | 'landing' | 'seo' | 'commerce';
+export type ServiceIconName = 'design' | 'landing' | 'seo' | 'commerce' | 'growth';
 
 export type ProjectType = 'website' | 'landing' | 'commerce' | 'unsure';
 
