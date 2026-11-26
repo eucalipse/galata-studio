@@ -38,14 +38,24 @@ export function ProjectCard({ project }: { project: Project }) {
       <p className="mt-1 text-xs uppercase tracking-[0.12em] text-gold/80">{t.portfolio.categories[project.category]}</p>
       <p className="mt-3 line-clamp-2 text-[15px] leading-relaxed text-mist">{project.description[lang]}</p>
 
-      <a
-        href={detailHref}
-        className="focus-ring mt-auto inline-flex w-fit items-center gap-2 rounded pt-5 text-sm text-cream/80 transition-colors duration-150 ease-out hover:text-gold-soft"
-      >
-        {t.portfolio.visit}
-        <span className="sr-only"> — {project.name}</span>
-        <ArrowIcon direction="up-right" className="h-3.5 w-3.5 transition-transform duration-200 ease-out group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-      </a>
+      <div className="mt-auto flex items-center gap-4 pt-5">
+        <a
+          href={project.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="focus-ring inline-flex w-fit items-center gap-2 rounded text-sm text-cream/80 transition-colors duration-150 ease-out hover:text-gold-soft"
+        >
+          {t.portfolio.visit}
+          <span className="sr-only"> — {project.name}</span>
+          <ArrowIcon direction="up-right" className="h-3.5 w-3.5 transition-transform duration-200 ease-out group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+        </a>
+        <a
+          href={detailHref}
+          className="focus-ring inline-flex w-fit items-center gap-2 rounded text-sm text-mist transition-colors duration-150 ease-out hover:text-cream"
+        >
+          {t.portfolio.caseStudy}
+        </a>
+      </div>
     </article>
   );
 }
