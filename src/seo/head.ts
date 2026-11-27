@@ -138,6 +138,17 @@ export function blogAddagioPartnershipHeadTags(): string {
   });
 }
 
+/** Static <head> tags for the /studios sister-studio network page. */
+export function studioNetworkHeadTags(): string {
+  const description = 'Galata Studio is part of a sister-studio network: Magdalena Studio (LatAm / global, remote-first) and Sarha Studio (Gulf / Middle East), each serving its own regional market.';
+  return baseTags({
+    title: `Our Studio Network | ${site.name}`,
+    description,
+    path: '/studios',
+    jsonLd: [{ ...business, description }],
+  });
+}
+
 const categoryLabelEn: Record<Project['category'], string> = {
   spa: 'Spa & Beauty',
   tattoo: 'Tattoo Studio',

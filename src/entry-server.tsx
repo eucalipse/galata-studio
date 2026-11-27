@@ -1,7 +1,7 @@
 import React from 'react';
 import { renderToString } from 'react-dom/server';
 import { App } from './App';
-import { headTags, addagioHeadTags, addagioTurkeyHeadTags, blogAddagioPartnershipHeadTags, workCaseStudyHeadTags } from './seo/head';
+import { headTags, addagioHeadTags, addagioTurkeyHeadTags, blogAddagioPartnershipHeadTags, workCaseStudyHeadTags, studioNetworkHeadTags } from './seo/head';
 import { SITE_URL } from './data/site';
 import { projects } from './data/projects';
 
@@ -14,6 +14,7 @@ export function getRoutes() {
     { url: '/addagio', dir: 'ltr' as const },
     { url: '/addagio/turkey', dir: 'ltr' as const },
     { url: '/blog/addagio-partnership', dir: 'ltr' as const },
+    { url: '/studios', dir: 'ltr' as const },
     ...projects.map((p) => ({ url: `/work/${p.id}`, dir: 'ltr' as const })),
   ];
 }
@@ -22,6 +23,7 @@ const headByPath: Record<string, () => string> = {
   '/addagio': addagioHeadTags,
   '/addagio/turkey': addagioTurkeyHeadTags,
   '/blog/addagio-partnership': blogAddagioPartnershipHeadTags,
+  '/studios': studioNetworkHeadTags,
 };
 
 export function render(path: string = '/') {

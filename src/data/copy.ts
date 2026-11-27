@@ -155,6 +155,7 @@ const tr = {
     address: 'Bereketzade Mah., Galata Kulesi Sk. No: 12, Beyoğlu / İstanbul',
     rights: 'Tüm hakları saklıdır.',
     top: 'Başa dön',
+    studioNetwork: 'Stüdyo Ağımız',
   },
 };
 
@@ -315,6 +316,7 @@ const en: Copy = {
     address: 'Bereketzade Mah., Galata Kulesi Sk. No: 12, Beyoğlu / Istanbul',
     rights: 'All rights reserved.',
     top: 'Back to top',
+    studioNetwork: 'Our Studio Network',
   },
 };
 

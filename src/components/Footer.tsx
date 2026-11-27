@@ -56,6 +56,11 @@ export function Footer({ hideLanguageSwitch = false }: { hideLanguageSwitch?: bo
                 Addagio
               </a>
             </li>
+            <li>
+              <a href="/studios" className="focus-ring inline-flex items-center gap-3 rounded text-cream/90 transition-colors duration-150 ease-out hover:text-gold-soft">
+                {f.studioNetwork}
+              </a>
+            </li>
           </ul>
         </div>
 
