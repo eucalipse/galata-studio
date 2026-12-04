@@ -3,6 +3,7 @@ import { useLanguage } from '../../contexts/LanguageContext';
 import { addagioCopy } from '../../data/addagioCopy';
 import { addagioCases } from '../../data/addagio';
 import { AddagioCaseCard } from './AddagioCaseCard';
+import { AddagioPartnerCard } from './AddagioPartnerCard';
 
 export function AddagioCases() {
   const { lang } = useLanguage();
@@ -25,6 +26,8 @@ export function AddagioCases() {
             </li>
           ))}
         </ul>
+
+        <AddagioPartnerCard />
       </div>
     </section>
   );
